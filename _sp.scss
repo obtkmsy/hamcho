@@ -1,0 +1,562 @@
+@charset "UTF-8";
+
+/* ========================================
+ 横幅967px 未満
+=========================================== */
+
+@media screen and (max-width: 967px) {
+  .pc {
+    display: none;
+  }
+
+  /* nav */
+
+  nav.sp {
+    background-color: white;
+
+    ul {
+      display: -webkit-flex;
+      display: -ms-flexbox;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: stretch;
+      align-content: flex-start;
+      justify-content: space-between;
+      -webkit-justify-content: space-between;
+      width: 100%;
+      padding: 0;
+      margin: 0 auto;
+
+      li {
+        width: 50%;
+        float: left;
+        margin: 0;
+
+        img {
+          width: 100%;
+          height: auto;
+        }
+      }
+    }
+  }
+
+  .pcclone {
+    display: none;
+    opacity: 0;
+  }
+
+  /* article */
+
+  article {
+    padding: 0 3%;
+    margin-top: 23px;
+
+    h1:first-child {
+      margin: 0 0 35px 0;
+    }
+
+    p:first-child {
+      margin-top: 0;
+    }
+
+    h1, h2 {
+      line-height: 1.25em;
+    }
+
+    h3 {
+      line-height: 1.25em;
+      text-align: center;
+      margin: 0 0 25px;
+    }
+  }
+
+  .archive {
+    .archiveleadtxt_newsandtopics, .archiveleadtxt_people, .archiveleadtxt_story, .archiveleadtxt_areaguide {
+      margin: 0 0 40px;
+      font-size: 15px;
+      line-height: 1.5;
+      text-align: left;
+    }
+  }
+
+  /* ポストリスト */
+
+  .post-list {
+    div {
+      margin: 0 0 35px 0;
+      padding-bottom: 35px;
+      background-color: #f1f8f3;
+      position: relative;
+      background-image: url(image/common/icon-arrow.svg);
+      background-size: 23px 11px;
+      background-repeat: no-repeat;
+      background-position: bottom 11px right 8px;
+
+      &.hamachonews {
+        margin: 0 0 10px 0;
+        padding: 0;
+        background-color: #f1f8f3;
+        position: relative;
+        background-image: url(image/common/icon-arrow.svg);
+        background-size: 23px 11px;
+        background-repeat: no-repeat;
+        background-position: bottom 11px right 8px;
+
+        a img {
+          width: 100%;
+          height: auto;
+        }
+
+        .txtarea {
+          margin-bottom: 0;
+          padding: 0;
+        }
+      }
+    }
+
+    h3 {
+      line-height: 1.2em !important;
+    }
+  }
+
+  .archive .post-list h2 {
+    line-height: 1.2em !important;
+  }
+
+  .post h3 {
+    margin: 1em 0;
+    text-align: left;
+  }
+
+  .post-list div.hamachonews {
+    ul {
+      padding: 10px 8px 0;
+      font-weight: bold;
+      font-family: 'Quicksand', sans-serif;
+
+      li {
+        float: left;
+        margin: 0;
+
+        &:last-child {
+          float: right;
+        }
+      }
+    }
+
+    h3 {
+      margin: 0;
+      padding: 20px 8px 45px;
+      text-align: left;
+      font-weight: normal;
+      font-size: 12px;
+    }
+  }
+
+  #more_disp {
+    width: 14px;
+    height: auto;
+    margin: 0 auto;
+  }
+
+  #page-navi {
+    margin: 0;
+    padding: 0;
+  }
+
+  /* More HAMACHO */
+
+  .morehamacho {
+    padding-top: 42px;
+
+    h3 {
+      text-align: center;
+      width: 149px;
+      margin: 0 auto 24px;
+    }
+
+    ul {
+      display: -webkit-box;
+      display: -moz-box;
+      display: -ms-box;
+      display: -webkit-flexbox;
+      display: -moz-flexbox;
+      display: -ms-flexbox;
+      display: -webkit-flex;
+      display: -moz-flex;
+      display: -ms-flex;
+      display: flex;
+      -webkit-box-lines: multiple;
+      -moz-box-lines: multiple;
+      -webkit-flex-wrap: wrap;
+      -moz-flex-wrap: wrap;
+      -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+      padding: 0 3%;
+
+      li {
+        width: 32.9333%;
+        float: left;
+        position: relative;
+        -moz-box-sizing: border-box;
+        -webkit-box-sizing: border-box;
+        -o-box-sizing: border-box;
+        -ms-box-sizing: border-box;
+        box-sizing: border-box;
+        border: 2px solid #83b965;
+        padding-bottom: 20px;
+        width: 100%;
+        margin-bottom: 27px;
+        position: relative;
+
+        &:nth-of-type(1) h4, &:nth-of-type(2) h4, &:nth-of-type(3) h4 {
+          margin: 0;
+        }
+
+        h4 {
+          margin: 0;
+          padding: 10px 10px 0;
+          font-weight: bold;
+          font-family: 'Quicksand', sans-serif;
+        }
+
+        p {
+          margin: 0;
+          padding: 10px 10px 0;
+          font-size: 15px;
+        }
+
+        img {
+          width: 100%;
+          height: auto;
+          vertical-align: bottom;
+        }
+      }
+    }
+  }
+
+  /* mainvisual */
+
+  #pagetop .mainvisual {
+    background-image: url(image/top/img-mainvisual-sp.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 460px;
+
+    h1 {
+      width: 50%;
+      max-width: 190px;
+      height: auto;
+      margin: 0 auto;
+      padding: 148px 0 42px;
+    }
+
+    h2 {
+      width: 61% !important;
+      margin: 0 auto;
+      padding: 0 0 65px;
+      font-weight: bold;
+      color: #ffffff;
+      line-height: 1.5;
+      text-shadow: 1px 1px 0 #000, -1px 1px 0 #000, 1px -1px 0 #000, -1px -1px 0 #000;
+    }
+  }
+
+  /* About */
+
+  .about h1, .contact h1 {
+    text-align: center;
+  }
+
+  /* Contact */
+
+  /* Privacy Policy */
+
+  .privacy {
+    h1 {
+      text-align: center;
+    }
+
+    h3 {
+      text-align: left;
+      margin: 1em 0;
+    }
+  }
+
+  /* HAMAP */
+
+  .hamap {
+    h1 {
+      text-align: center;
+    }
+
+    h3 {
+      font-size: 16px;
+      margin: 16px 0;
+      padding: 0;
+      text-align: left;
+    }
+
+    p {
+      margin: 0 0 20px;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .download {
+      width: 100%;
+      height: 48px;
+      line-height: 48px;
+      margin: 15px auto 60px;
+
+      &.en {
+        margin-bottom: 0;
+      }
+
+      a {
+        display: block;
+        color: #ffffff;
+        background-color: #000000;
+        text-align: center;
+      }
+    }
+  }
+
+  /* Strollin */
+
+  .strollin {
+    h1, h2 {
+      text-align: center;
+    }
+
+    .rute {
+      text-align: center;
+      margin: 30px 0;
+      text-align: center;
+      margin: 30px 0;
+
+      ul {
+        width: 270px;
+        margin: 0 auto;
+
+        li {
+          width: auto;
+          float: left;
+          margin: 0;
+          padding: 0;
+          font-size: 20px;
+
+          &.arrow img {
+            width: 28px;
+            height: 25px;
+            margin: 0 20px;
+          }
+        }
+      }
+    }
+
+    .ruteimg {
+      margin: 30px 0;
+    }
+
+    ul li img {
+      width: 100%;
+      height: auto;
+    }
+  }
+
+  .googlemap {
+    position: relative;
+    margin-top: 100px;
+    cursor: pointer;
+
+    iframe {
+      border: none;
+    }
+
+    .strollinmapicon {
+      position: absolute;
+      top: 15px;
+      right: 18px;
+    }
+  }
+
+  /* fbanner */
+
+  .fbannerarea {
+    margin: 62px auto 22px;
+
+    ul li {
+      width: 100%;
+      height: auto;
+      margin-bottom: 23px;
+
+      a {
+        display: block;
+      }
+
+      img {
+        width: 100%;
+        height: auto;
+        vertical-align: bottom;
+      }
+    }
+  }
+
+  /* footer */
+
+  footer {
+    padding: 30px 0;
+    color: #ffffff;
+
+    .logo img {
+      width: 104px !important;
+    }
+
+    ul.sns {
+      width: 50%;
+      margin: 25px auto 30px;
+      display: block;
+      display: -webkit-flex;
+      display: -ms-flexbox;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: stretch;
+      align-content: flex-start;
+      justify-content: space-between;
+      -webkit-justify-content: space-between;
+
+      li {
+        float: left;
+        margin: 0;
+      }
+    }
+  }
+
+  /* footer .firstline,
+  footer .secondline,
+  footer .thirdline ul {
+   display: none;
+  }
+  footer .thirdline ul.sns {
+   width: 50%;
+   margin: 25px auto 30px;
+   display: block;
+   display:-webkit-flex;
+   display:-ms-flexbox;
+   display:flex;
+   flex-wrap:wrap;
+   align-items:stretch;
+   align-content:flex-start;
+   justify-content:space-between;
+   -webkit-justify-content:space-between;
+  }
+  footer .thirdline ul.sns li {
+   float: left;
+   margin: 0;
+  }
+  */
+
+  .post-list h3 {
+    text-align: left;
+    margin: 1em 0;
+  }
+
+  .shoplist {
+    overflow: scroll;
+  }
+
+  .servicepass .print-about {
+    text-align: right;
+    margin: 0 0 2em 0;
+
+    img {
+      width: 60%;
+    }
+  }
+
+  .shoplist {
+    .genre {
+      margin: 0 0 1em 0;
+    }
+
+    table {
+      width: 600px;
+    }
+  }
+
+  .post-list {
+    div.relatedlink {
+      background-color: #f1f8f3;
+      position: relative;
+      background-image: url(image/common/icon-arrow.svg);
+      background-size: 35px 16px;
+      background-repeat: no-repeat;
+      background-position: bottom 21px right 9px;
+      padding: 0;
+
+      .txtarea {
+        margin-bottom: 0;
+        padding-bottom: 0;
+      }
+    }
+
+    h3 {
+      line-height: 1.2em !important;
+    }
+  }
+
+  .archive .post-list h2 {
+    line-height: 1.2em !important;
+  }
+
+  .post-list h3 {
+    font-size: 16px;
+    font-weight: 500;
+    margin: 1em 0;
+  }
+
+  .related-link {
+    h2 {
+      text-align: center;
+      margin: 50px 0 25px 0;
+    }
+
+    h3 {
+      font-weight: bold;
+    }
+  }
+
+  .post-list div.relatedlink {
+    ul {
+      padding: 10px 8px 0;
+      font-family: 'Quicksand', sans-serif;
+      font-weight: bold;
+
+      li {
+        float: left;
+        margin: 0;
+
+        &:last-child {
+          float: right;
+        }
+      }
+    }
+
+    h3 {
+      padding: 20px 8px 60px;
+      text-align: left;
+      font-weight: normal;
+      font-size: inherit;
+      margin: 0;
+      color: #000000;
+    }
+  }
+
+  .sidebar ul {
+    font-family: 'Quicksand', sans-serif;
+  }
+}
+
+/* end media query */

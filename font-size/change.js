@@ -1,0 +1,12 @@
+$(function(){
+	$(".font-big-button").click(function(){
+		$("article").addClass("font-big");
+		$(".font-size").addClass("font-big-active");
+	})
+});
+$(function(){
+	$(".font-small-button").click(function(){
+		$("article").removeClass("font-big");
+		$(".font-size").removeClass("font-big-active");
+	})
+});
